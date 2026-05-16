@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ (ಡಿಜಿಟಲ್ ನಾಕಾ)</string>
+    <string name="call_now">ಕರೆ ಮಾಡಿ</string>
+    <string name="available">ಲಭ್ಯವಿದೆ</string>
+    <string name="not_available">ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="skill_gardener">ತೋಟಗಾರಿಕೆ</string>
+    <string name="skill_cleaning">ಸ್ವಚ್ಛಗೊಳಿಸುವುದು</string>
+    <string name="rate">ದರ: ₹%s/ದಿನ</string>
+</resources>
