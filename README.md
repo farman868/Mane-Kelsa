@@ -1,6 +1,14 @@
 # Mane-Kelsa (Digital Naka)
 
+[![Android CI](https://github.com/farman868/Mane-Kelsa/actions/workflows/android-ci.yml/badge.svg)](https://github.com/farman868/Mane-Kelsa/actions/workflows/android-ci.yml)
+
 **Mane-Kelsa** is a hyper-local Android work directory built with **Kotlin**, **Jetpack Compose**, **Material 3**, and optional **Firebase Firestore** sync. It connects daily-wage workers and local residents/contractors for **2-hour, half-day, and full-day** tasks, with full **English** and **Kannada (ಕನ್ನಡ)** support.
+
+## Screenshots
+
+| Role Selection | Worker Directory | Jobs Board | Earnings Tracker | Operations Profile |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/01-role-selection.png" width="180" alt="Role selection screen" /> | <img src="docs/screenshots/02-directory.png" width="180" alt="Worker directory screen" /> | <img src="docs/screenshots/03-jobs.png" width="180" alt="Jobs board screen" /> | <img src="docs/screenshots/04-earnings.png" width="180" alt="Earnings tracker screen" /> | <img src="docs/screenshots/05-profile.png" width="180" alt="Admin profile dashboard" /> |
 
 ## Features
 
@@ -19,7 +27,7 @@
 - **Earnings Tracker**
   - Shows Total Earned, Last 24 hrs, Completed Jobs count, payment history, and **+ Add Entry** for offline cash work.
 - **Bilingual (English & ಕನ್ನಡ)**
-  - In-app language switcher available on both the role screen and the top bar of every tab, persisted across restarts.
+  - In-app language switcher available on both the role screen and the top bar of every tab, persisted across restarts (`129/129` strings translated).
 - **Works Offline Out of the Box + Optional Live Firebase Sync**
   - Runs immediately without `google-services.json` using persistent local storage (`SharedPreferences` + JSON).
   - Automatically switches to real-time **Firebase Firestore** when `google-services.json` is added and the Google Services plugin is enabled.
@@ -68,3 +76,11 @@ app/src/main/java/com/manekelsa/app/
    ```bash
    ./gradlew assembleDebug
    ```
+
+## Try the App
+
+- **Live in browser**: Embed/host `app-debug.apk` on [Appetize.io](https://appetize.io/) (upload the APK from GitHub Releases or CI artifacts).
+- **On an Android device**: Download the latest `app-debug.apk` from the **Actions** tab (artifact: `mane-kelsa-debug-apk`) or **Releases**, or install directly via:
+  ```bash
+  adb install -r app/build/outputs/apk/debug/app-debug.apk
+  ```
