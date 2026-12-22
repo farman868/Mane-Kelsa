@@ -11,7 +11,7 @@
     <string name="worker_subtitle">ಲಭ್ಯತೆ ಬದಲಿಸಿ, ಕೆಲಸ ಸ್ವೀಕರಿಸಿ &amp; ಆದಾಯ ನೋಡಿ</string>
     <string name="role_admin">ನಿವಾಸಿ / ನಿರ್ವಾಹಕ (Admin)</string>
     <string name="admin_subtitle">ಕಾರ್ಮಿಕರನ್ನು ಹುಡುಕಿ, ಕೆಲಸ ಪೋಸ್ಟ್ ಮಾಡಿ &amp; ನಿರ್ವಹಿಸಿ</string>
-    <string name="switch_role">ಪಾತ್ರ ಬದಲಿಸಿ</string>
+    <string name="action_switch_role">ಪಾತ್ರ ಬದಲಿಸಿ</string>
 
     <!-- Sync badge -->
     <string name="mode_firebase">ಲೈವ್ ಸಿಂಕ್</string>

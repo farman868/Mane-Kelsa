@@ -11,7 +11,7 @@
     <string name="worker_subtitle">Toggle availability, accept nearby jobs &amp; track earnings</string>
     <string name="role_admin">Resident / Admin</string>
     <string name="admin_subtitle">Find available workers, post jobs &amp; manage operations</string>
-    <string name="switch_role">Switch Role</string>
+    <string name="action_switch_role">Switch Role</string>
 
     <!-- Sync badge -->
     <string name="mode_firebase">Live Sync</string>

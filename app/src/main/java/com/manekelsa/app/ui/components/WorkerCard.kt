@@ -80,7 +80,7 @@ fun WorkerCard(
             width = 1.dp,
             color = if (worker.isAvailable) SuccessGreenBright.copy(alpha = 0.45f) else CrispBorder
         ),
-        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(

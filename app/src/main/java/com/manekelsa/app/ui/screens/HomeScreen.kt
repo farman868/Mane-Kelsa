@@ -203,7 +203,7 @@ fun HomeScreen(
                     IconButton(onClick = onSwitchRole) {
                         Icon(
                             imageVector = Icons.Filled.SwapHoriz,
-                            contentDescription = stringResource(R.string.switch_role),
+                            contentDescription = stringResource(R.string.action_switch_role),
                             tint = MaterialTheme.colorScheme.onSurface
                         )
                     }
@@ -1128,7 +1128,13 @@ private fun EarningRow(record: EarningsRecord) {
                     record.area.takeIf { it.isNotBlank() }
                 ).joinToString(" • ")
                 if (meta.isNotEmpty()) {
-                    Text(meta, style = MaterialTheme.typography.bodyMedium, color = SoftGray, maxLines = 1)
+                    Text(
+                        text = meta,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = SoftGray,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
                 }
                 val dateStr = formatShortDate(record.dateMillis)
                 if (dateStr.isNotEmpty()) {
@@ -1375,7 +1381,13 @@ private fun ProfileTab(
         ) {
             Icon(Icons.Filled.SwapHoriz, contentDescription = null, tint = MaterialTheme.colorScheme.onSurface)
             Spacer(modifier = Modifier.width(8.dp))
-            Text(stringResource(R.string.switch_role), color = MaterialTheme.colorScheme.onSurface, fontWeight = FontWeight.Bold)
+            Text(
+                text = stringResource(R.string.action_switch_role),
+                color = MaterialTheme.colorScheme.onSurface,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1,
+                softWrap = false
+            )
         }
     }
 }
