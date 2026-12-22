@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="app_tagline">Digital Naka • Hyper-Local Work Directory</string>
+    <string name="home_title">Mane-Kelsa Directory</string>
+
+    <!-- Roles -->
+    <string name="welcome_msg">Welcome</string>
+    <string name="choose_role_msg">Choose how you want to use Mane-Kelsa</string>
+    <string name="role_worker">Worker</string>
+    <string name="worker_subtitle">Toggle availability, accept nearby jobs &amp; track earnings</string>
+    <string name="role_admin">Resident / Admin</string>
+    <string name="admin_subtitle">Find available workers, post jobs &amp; manage operations</string>
+    <string name="switch_role">Switch Role</string>
+
+    <!-- Sync badge -->
+    <string name="mode_firebase">Live Sync</string>
+    <string name="mode_demo">Local Mode</string>
+    <string name="mode_firebase_desc">Connected to Firebase Firestore for real-time updates across devices.</string>
+    <string name="mode_demo_desc">Running with offline local storage (edits persist on this device). Add google-services.json to enable live Firebase sync.</string>
+    <string name="reset_demo_data">Reset Demo Data</string>
+    <string name="demo_data_reset">Demo data restored</string>
+
+    <!-- Tabs -->
+    <string name="tab_directory">Directory</string>
+    <string name="tab_jobs">Jobs</string>
+    <string name="tab_earnings">Earnings</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Status & Availability -->
+    <string name="worker_available">Available</string>
+    <string name="worker_busy">Not Available</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not Available</string>
+    <string name="availability_prompt">Tap to change your daily status</string>
+    <string name="available_count_fmt">%1$d of %2$d available nearby</string>
+    <string name="available_only">Available only</string>
+    <string name="status_open">Open</string>
+    <string name="status_accepted">Accepted</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Skills -->
+    <string name="gardening_skill">Gardening</string>
+    <string name="cleaning_skill">Cleaning</string>
+    <string name="plumbing_skill">Plumbing</string>
+    <string name="electrical_skill">Electrical</string>
+    <string name="painting_skill">Painting</string>
+    <string name="carpentry_skill">Carpentry</string>
+    <string name="masonry_skill">Masonry</string>
+    <string name="helper_skill">Helper</string>
+
+    <!-- Durations -->
+    <string name="duration_two_hours">2 Hours</string>
+    <string name="duration_half_day">Half-Day</string>
+    <string name="duration_full_day">Full-Day</string>
+
+    <!-- Gender -->
+    <string name="gender_any">Any</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_label">Gender</string>
+    <string name="gender_preference">Gender Preference</string>
+
+    <!-- Actions -->
+    <string name="call_now_button">Call Now</string>
+    <string name="call_direct">Call Direct</string>
+    <string name="sms_button">SMS</string>
+    <string name="accept_work">Accept Work</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="job_accepted_toast">Job accepted! You can call the contractor now.</string>
+    <string name="job_completed_toast">Job completed &amp; added to Earnings!</string>
+    <string name="job_posted_toast">Job posted successfully!</string>
+    <string name="worker_saved_toast">Worker profile saved!</string>
+    <string name="earning_saved_toast">Earnings entry added!</string>
+    <string name="thanks_rating_toast">Thanks for recommending this worker!</string>
+    <string name="thumbs_up">Recommend</string>
+    <string name="verified">Verified</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="apply_filters">Apply Filters</string>
+    <string name="reset_filters">Reset</string>
+    <string name="close">Close</string>
+
+    <!-- Search & Filters -->
+    <string name="search_hint">Search name, area or skill…</string>
+    <string name="filters_title">Filter Workers</string>
+    <string name="filter_all">All</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_nearest">Nearest</string>
+    <string name="sort_lowest_rate">Lowest Rate</string>
+    <string name="sort_highest_rating">Top Rated</string>
+    <string name="max_rate_fmt">Max Daily Rate: ₹%1$d</string>
+    <string name="duration_label">Work Duration</string>
+    <string name="nearest_street">Nearest Area</string>
+    <string name="daily_rate">Daily Rate</string>
+    <string name="two_hour_rate_fmt">2 hrs: ₹%1$d</string>
+    <string name="daily_rate_fmt">₹%1$d/day</string>
+
+    <!-- Empty & Error States -->
+    <string name="no_workers_title">No workers match</string>
+    <string name="no_workers_subtitle">Try clearing filters or searching another Hubli area.</string>
+    <string name="no_jobs_title">No jobs in this view</string>
+    <string name="no_jobs_subtitle">Post a new job or switch status filter to see more tasks.</string>
+    <string name="no_earnings_title">No earnings recorded yet</string>
+    <string name="no_earnings_subtitle">Complete a job or tap + Add Entry to log offline cash work.</string>
+    <string name="loading_workers">Loading nearby workers…</string>
+
+    <!-- Jobs Form -->
+    <string name="post_job_title">Post a New Job</string>
+    <string name="contractor_name_label">Contractor / Resident Name</string>
+    <string name="phone_label">Phone Number (10 digits)</string>
+    <string name="work_type_label">Work Description</string>
+    <string name="skill_category_label">Skill Category</string>
+    <string name="area_label">Area / Locality</string>
+    <string name="rate_label">Offered Rate (₹)</string>
+    <string name="notes_label">Notes (optional)</string>
+    <string name="posted_by_fmt">By %1$s</string>
+    <string name="accepted_by_fmt">Accepted by %1$s</string>
+    <string name="confirm_delete_job">Delete this job post?</string>
+    <string name="confirm_delete_worker_fmt">Remove %1$s from the directory?</string>
+
+    <!-- Earnings -->
+    <string name="earnings_total">Total Earned</string>
+    <string name="earnings_today">Last 24 hrs</string>
+    <string name="earnings_jobs_done">Jobs Done</string>
+    <string name="earnings_history">Payment History</string>
+    <string name="add_earning_title">Log Cash Earning</string>
+    <string name="add_earning_btn">Add Entry</string>
+    <string name="client_name_label">Client / Contractor Name</string>
+
+    <!-- Profile & Worker Registration -->
+    <string name="my_worker_profile">My Worker Profile</string>
+    <string name="select_worker_account">Active Worker</string>
+    <string name="register_worker_title">Register New Worker</string>
+    <string name="edit_worker_title">Edit Worker Profile</string>
+    <string name="worker_name_label">Worker Full Name</string>
+    <string name="daily_rate_input_label">Daily Rate (₹)</string>
+    <string name="two_hour_rate_input_label">2-Hour Rate (₹, optional)</string>
+    <string name="admin_dashboard_title">Operations Summary</string>
+    <string name="stat_total_workers">Workers</string>
+    <string name="stat_available">Available</string>
+    <string name="stat_open_jobs">Open Jobs</string>
+    <string name="stat_payouts">Payouts</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="add_worker_btn">Add Worker</string>
+    <string name="post_job_btn">Post Job</string>
+
+    <!-- Validation & Errors -->
+    <string name="error_name">Enter a valid name (at least 2 characters)</string>
+    <string name="error_contractor">Enter contractor or resident name</string>
+    <string name="error_phone">Enter a valid 10-digit Indian phone number</string>
+    <string name="error_area">Enter a locality / area</string>
+    <string name="error_rate">Enter a valid wage amount</string>
+    <string name="error_work_type">Describe the type of work</string>
+    <string name="error_no_dialer">No phone app found on this device</string>
+    <string name="error_no_sms">No messaging app found on this device</string>
+    <string name="dismiss">Dismiss</string>
+</resources>

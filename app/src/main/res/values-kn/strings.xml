@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ</string>
+    <string name="app_tagline">ಡಿಜಿಟಲ್ ನಾಕಾ • ಸ್ಥಳೀಯ ಕೆಲಸ ಡೈರೆಕ್ಟರಿ</string>
+    <string name="home_title">ಮನೆ-ಕೆಲಸ ಡೈರೆಕ್ಟರಿ</string>
+
+    <!-- Roles -->
+    <string name="welcome_msg">ಸ್ವಾಗತ</string>
+    <string name="choose_role_msg">ಮನೆ-ಕೆಲಸವನ್ನು ಹೇಗೆ ಬಳಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="role_worker">ಕಾರ್ಮಿಕರು (Worker)</string>
+    <string name="worker_subtitle">ಲಭ್ಯತೆ ಬದಲಿಸಿ, ಕೆಲಸ ಸ್ವೀಕರಿಸಿ &amp; ಆದಾಯ ನೋಡಿ</string>
+    <string name="role_admin">ನಿವಾಸಿ / ನಿರ್ವಾಹಕ (Admin)</string>
+    <string name="admin_subtitle">ಕಾರ್ಮಿಕರನ್ನು ಹುಡುಕಿ, ಕೆಲಸ ಪೋಸ್ಟ್ ಮಾಡಿ &amp; ನಿರ್ವಹಿಸಿ</string>
+    <string name="switch_role">ಪಾತ್ರ ಬದಲಿಸಿ</string>
+
+    <!-- Sync badge -->
+    <string name="mode_firebase">ಲೈವ್ ಸಿಂಕ್</string>
+    <string name="mode_demo">ಲೋಕಲ್ ಮೋಡ್</string>
+    <string name="mode_firebase_desc">ರಿಯಲ್-ಟೈಮ್ ಅಪ್ಡೇಟ್‌ಗಳಿಗಾಗಿ Firebase Firestore ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ.</string>
+    <string name="mode_demo_desc">ಈ ಫೋನಿನ ಲೋಕಲ್ ಸ್ಟೋರೇಜ್‌ನಲ್ಲಿ ಡೇಟಾ ಉಳಿಯುತ್ತದೆ. ಲೈವ್ ಸಿಂಕ್‌ಗಾಗಿ google-services.json ಸೇರಿಸಿ.</string>
+    <string name="reset_demo_data">ಡೆಮೊ ಡೇಟಾ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="demo_data_reset">ಡೆಮೊ ಡೇಟಾ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+
+    <!-- Tabs -->
+    <string name="tab_directory">ಪಟ್ಟಿ</string>
+    <string name="tab_jobs">ಕೆಲಸಗಳು</string>
+    <string name="tab_earnings">ಆದಾಯ</string>
+    <string name="tab_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <!-- Status & Availability -->
+    <string name="worker_available">ಲಭ್ಯವಿದೆ</string>
+    <string name="worker_busy">ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="available">ಲಭ್ಯವಿದೆ</string>
+    <string name="not_available">ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="availability_prompt">ನಿಮ್ಮ ದೈನಂದಿನ ಲಭ್ಯತೆಯನ್ನು ಬದಲಾಯಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="available_count_fmt">ಹತ್ತಿರದಲ್ಲಿ %2$d ರಲ್ಲಿ %1$d ಲಭ್ಯ</string>
+    <string name="available_only">ಲಭ್ಯವಿರುವವರು ಮಾತ್ರ</string>
+    <string name="status_open">ತೆರೆದಿದೆ</string>
+    <string name="status_accepted">ಸ್ವೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="status_completed">ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+
+    <!-- Skills -->
+    <string name="gardening_skill">ತೋಟಗಾರಿಕೆ</string>
+    <string name="cleaning_skill">ಸ್ವಚ್ಛಗೊಳಿಸುವುದು</string>
+    <string name="plumbing_skill">ಪ್ಲಂಬಿಂಗ್</string>
+    <string name="electrical_skill">ಎಲೆಕ್ಟ್ರಿಕಲ್</string>
+    <string name="painting_skill">ಪೇಂಟಿಂಗ್</string>
+    <string name="carpentry_skill">ಬಡಗಿ ಕೆಲಸ</string>
+    <string name="masonry_skill">ಗಾರೆ ಕೆಲಸ</string>
+    <string name="helper_skill">ಸಹಾಯಕರು</string>
+
+    <!-- Durations -->
+    <string name="duration_two_hours">2 ಗಂಟೆ</string>
+    <string name="duration_half_day">ಅರ್ಧ ದಿನ</string>
+    <string name="duration_full_day">ಪೂರ್ಣ ದಿನ</string>
+
+    <!-- Gender -->
+    <string name="gender_any">ಯಾರಾದರೂ</string>
+    <string name="gender_male">ಪುರುಷ</string>
+    <string name="gender_female">ಮಹಿಳೆ</string>
+    <string name="gender_label">ಲಿಂಗ</string>
+    <string name="gender_preference">ಲಿಂಗ ಆದ್ಯತೆ</string>
+
+    <!-- Actions -->
+    <string name="call_now_button">ಕರೆ ಮಾಡಿ</string>
+    <string name="call_direct">ನೇರ ಕರೆ</string>
+    <string name="sms_button">ಸಂದೇಶ</string>
+    <string name="accept_work">ಕೆಲಸ ಸ್ವೀಕರಿಸಿ</string>
+    <string name="mark_complete">ಪೂರ್ಣ ಎಂದು ಗುರುತಿಸಿ</string>
+    <string name="job_accepted_toast">ಕೆಲಸ ಸ್ವೀಕರಿಸಲಾಗಿದೆ! ಈಗ ಕರೆ ಮಾಡಬಹುದು.</string>
+    <string name="job_completed_toast">ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿತು ಮತ್ತು ಆದಾಯಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ!</string>
+    <string name="job_posted_toast">ಹೊಸ ಕೆಲಸ ಪೋಸ್ಟ್ ಮಾಡಲಾಗಿದೆ!</string>
+    <string name="worker_saved_toast">ಕಾರ್ಮಿಕರ ಪ್ರೊಫೈಲ್ ಉಳಿಸಲಾಗಿದೆ!</string>
+    <string name="earning_saved_toast">ಆದಾಯ ದಾಖಲೆ ಸೇರಿಸಲಾಗಿದೆ!</string>
+    <string name="thanks_rating_toast">ಶಿಫಾರಸು ಮಾಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು!</string>
+    <string name="thumbs_up">ಶಿಫಾರಸು</string>
+    <string name="verified">ಪರಿಶೀಲಿತ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="edit">ತಿದ್ದುಪಡಿ</string>
+    <string name="apply_filters">ಫಿಲ್ಟರ್ ಅನ್ವಯಿಸಿ</string>
+    <string name="reset_filters">ಮರುಹೊಂದಿಸಿ</string>
+    <string name="close">ಮುಚ್ಚಿ</string>
+
+    <!-- Search & Filters -->
+    <string name="search_hint">ಹೆಸರು, ಪ್ರದೇಶ ಅಥವಾ ಕೆಲಸ ಹುಡುಕಿ…</string>
+    <string name="filters_title">ಕಾರ್ಮಿಕರ ಫಿಲ್ಟರ್</string>
+    <string name="filter_all">ಎಲ್ಲಾ</string>
+    <string name="sort_by">ಕ್ರಮ</string>
+    <string name="sort_nearest">ಹತ್ತಿರದ</string>
+    <string name="sort_lowest_rate">ಕಡಿಮೆ ದರ</string>
+    <string name="sort_highest_rating">ಉತ್ತಮ ರೇಟಿಂಗ್</string>
+    <string name="max_rate_fmt">ಗರಿಷ್ಠ ದಿನದ ದರ: ₹%1$d</string>
+    <string name="duration_label">ಕೆಲಸದ ಅವಧಿ</string>
+    <string name="nearest_street">ಹತ್ತಿರದ ಪ್ರದೇಶ</string>
+    <string name="daily_rate">ದಿನದ ದರ</string>
+    <string name="two_hour_rate_fmt">2 ಗಂಟೆ: ₹%1$d</string>
+    <string name="daily_rate_fmt">₹%1$d/ದಿನ</string>
+
+    <!-- Empty & Error States -->
+    <string name="no_workers_title">ಯಾವುದೇ ಕಾರ್ಮಿಕರು ಸಿಗಲಿಲ್ಲ</string>
+    <string name="no_workers_subtitle">ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆಗೆದು ಅಥವಾ ಬೇರೆ ಪ್ರದೇಶ ಹುಡುಕಿ.</string>
+    <string name="no_jobs_title">ಈ ವಿಭಾಗದಲ್ಲಿ ಕೆಲಸಗಳಿಲ್ಲ</string>
+    <string name="no_jobs_subtitle">ಹೊಸ ಕೆಲಸ ಪೋಸ್ಟ್ ಮಾಡಿ ಅಥವಾ ಬೇರೆ ಫಿಲ್ಟರ್ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="no_earnings_title">ಇನ್ನೂ ಆದಾಯ ದಾಖಲಾಗಿಲ್ಲ</string>
+    <string name="no_earnings_subtitle">ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸಿ ಅಥವಾ + ಸೇರಿಸಿ ಬಟನ್ ಒತ್ತಿ.</string>
+    <string name="loading_workers">ಹತ್ತಿರದ ಕಾರ್ಮಿಕರನ್ನು ಲೋಡ್ ಮಾಡುತ್ತಿದೆ…</string>
+
+    <!-- Jobs Form -->
+    <string name="post_job_title">ಹೊಸ ಕೆಲಸ ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="contractor_name_label">ಗುತ್ತಿಗೆದಾರ / ನಿವಾಸಿ ಹೆಸರು</string>
+    <string name="phone_label">ಫೋನ್ ಸಂಖ್ಯೆ (10 ಅಂಕೆ)</string>
+    <string name="work_type_label">ಕೆಲಸದ ವಿವರ</string>
+    <string name="skill_category_label">ಕೆಲಸದ ವಿಧ</string>
+    <string name="area_label">ಪ್ರದೇಶ</string>
+    <string name="rate_label">ಕೊಡುವ ದರ (₹)</string>
+    <string name="notes_label">ಸೂಚನೆಗಳು (ಐಚ್ಛಿಕ)</string>
+    <string name="posted_by_fmt">ಪೋಸ್ಟ್ ಮಾಡಿದವರು: %1$s</string>
+    <string name="accepted_by_fmt">ಸ್ವೀಕರಿಸಿದವರು: %1$s</string>
+    <string name="confirm_delete_job">ಈ ಕೆಲಸದ ಪೋಸ್ಟ್ ಅಳಿಸಬೇಕೇ?</string>
+    <string name="confirm_delete_worker_fmt">%1$s ಅವರನ್ನು ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಬೇಕೇ?</string>
+
+    <!-- Earnings -->
+    <string name="earnings_total">ಒಟ್ಟು ಆದಾಯ</string>
+    <string name="earnings_today">ಕಳೆದ 24 ಗಂಟೆ</string>
+    <string name="earnings_jobs_done">ಪೂರ್ಣ ಕೆಲಸಗಳು</string>
+    <string name="earnings_history">ಪಾವತಿ ಇತಿಹಾಸ</string>
+    <string name="add_earning_title">ನಗದು ಆದಾಯ ಸೇರಿಸಿ</string>
+    <string name="add_earning_btn">ದಾಖಲೆ ಸೇರಿಸಿ</string>
+    <string name="client_name_label">ಗ್ರಾಹಕರ ಹೆಸರು</string>
+
+    <!-- Profile & Worker Registration -->
+    <string name="my_worker_profile">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="select_worker_account">ಸಕ್ರಿಯ ಕಾರ್ಮಿಕ</string>
+    <string name="register_worker_title">ಹೊಸ ಕಾರ್ಮಿಕ ನೋಂದಣಿ</string>
+    <string name="edit_worker_title">ಪ್ರೊಫೈಲ್ ತಿದ್ದುಪಡಿ</string>
+    <string name="worker_name_label">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="daily_rate_input_label">ದಿನದ ದರ (₹)</string>
+    <string name="two_hour_rate_input_label">2-ಗಂಟೆ ದರ (₹, ಐಚ್ಛಿಕ)</string>
+    <string name="admin_dashboard_title">ಕಾರ್ಯಾಚರಣೆ ಸಾರಾಂಶ</string>
+    <string name="stat_total_workers">ಕಾರ್ಮಿಕರು</string>
+    <string name="stat_available">ಲಭ್ಯ</string>
+    <string name="stat_open_jobs">ತೆರೆದ ಕೆಲಸಗಳು</string>
+    <string name="stat_payouts">ಪಾವತಿಗಳು</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಿಯೆಗಳು</string>
+    <string name="add_worker_btn">ಕಾರ್ಮಿಕ ಸೇರಿಸಿ</string>
+    <string name="post_job_btn">ಕೆಲಸ ಪೋಸ್ಟ್</string>
+
+    <!-- Validation & Errors -->
+    <string name="error_name">ಸರಿಯಾದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_contractor">ಗುತ್ತಿಗೆದಾರರ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_phone">ಸರಿಯಾದ 10 ಅಂಕೆಯ ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+    <string name="error_area">ಪ್ರದೇಶವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_rate">ಸರಿಯಾದ ದರವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_work_type">ಕೆಲಸದ ವಿವರವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_no_dialer">ಈ ಫೋನಿನಲ್ಲಿ ಡಯಲರ್ ಆ್ಯಪ್ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="error_no_sms">ಈ ಫೋನಿನಲ್ಲಿ SMS ಆ್ಯಪ್ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="dismiss">ಮುಚ್ಚಿ</string>
+</resources>

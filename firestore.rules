@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Workers directory: public read so residents can find nearby help quickly.
+    // Writes require an authenticated user (enable Firebase Phone Auth for production).
+    match /workers/{workerId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.rateDaily is number
+        && request.resource.data.rateDaily >= 100;
+      allow update, delete: if request.auth != null
+        && (resource.data.ownerUid == request.auth.uid || request.auth.token.admin == true);
+    }
+
+    // Job posts created by residents/contractors.
+    match /jobs/{jobId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.workType is string
+        && request.resource.data.rate is number
+        && request.resource.data.rate >= 50;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null
+        && (resource.data.ownerUid == request.auth.uid || request.auth.token.admin == true);
+    }
+
+    // Earnings records: preserve legacy field names ("type of work", "working hours").
+    match /earnings/{recordId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.rate is number
+        && request.resource.data.rate > 0;
+      allow update, delete: if request.auth != null && request.auth.token.admin == true;
+    }
+  }
+}
